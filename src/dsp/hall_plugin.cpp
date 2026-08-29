@@ -135,13 +135,13 @@ static int hall_get_param(void *inst, const char *key, char *buf, int buf_len) {
             "{\"key\":\"delay\",\"label\":\"Predelay\"},"
             "{\"key\":\"width\",\"label\":\"Width\"},"
             "{\"key\":\"modulation\",\"label\":\"Modulation\"},"
-            "{\"key\":\"wander\",\"label\":\"Wander\"},"
-            "{\"key\":\"high_cut\",\"label\":\"High Cut\"},"
+            "{\"key\":\"wander\",\"short_name\":\"WNDR\",\"label\":\"Wander\"},"
+            "{\"key\":\"high_cut\",\"short_name\":\"HI CUT\",\"label\":\"High Cut\"},"
             "{\"key\":\"high_xo\",\"label\":\"High Cross\"},"
-            "{\"key\":\"high_mult\",\"label\":\"High Mult\"},"
-            "{\"key\":\"low_cut\",\"label\":\"Low Cut\"},"
+            "{\"key\":\"high_mult\",\"short_name\":\"HI MLT\",\"label\":\"High Mult\"},"
+            "{\"key\":\"low_cut\",\"short_name\":\"LO CUT\",\"label\":\"Low Cut\"},"
             "{\"key\":\"low_xo\",\"label\":\"Low Cross\"},"
-            "{\"key\":\"low_mult\",\"label\":\"Low Mult\"}"
+            "{\"key\":\"low_mult\",\"short_name\":\"LO MLT\",\"label\":\"Low Mult\"}"
             "]}}}";
         strncpy(buf,j,buf_len-1); buf[buf_len-1]='\0'; return strlen(buf);
     }
